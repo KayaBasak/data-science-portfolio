@@ -1,45 +1,32 @@
-# Python Analysis
+# SQL Data Cleaning – Google BigQuery
 
-Python was used for data preparation, exploratory data analysis (EDA), and in-depth analysis of the Cyclistic bike-share dataset.
+SQL was used in Google BigQuery to perform data inspection, data quality assessment, cleaning, and post-cleaning validation.
 
 ## Files
 
 | File | Description |
 |---|---|
-| `Cyclistic_DataPreparation.ipynb` | Combines the monthly CSV files into a single dataset and performs an initial inspection. |
-| `Cyclistic_DataAnalysis.ipynb` | Performs exploratory data analysis (EDA) and in-depth analysis to compare riding behaviours between annual members and casual riders. |
+| `01_initial_data_inspection.sql` | Examines the dataset structure, column values, record counts, and data types. |
+| `02_data_quality_checks.sql` | Identifies missing values, duplicate records, invalid timestamps, and unusual ride durations. |
+| `03_data_cleaning.sql` | Removes duplicate records and trips with invalid timestamps, while retaining missing station information where appropriate. Calculates additional analytical fields. |
+| `04_post_cleaning_validation.sql` | Validates the cleaned dataset and checks whether the identified data quality issues have been addressed. |
 
-## Analysis Workflow
+## Data Cleaning Process
 
-The data analysis notebook consists of two main stages:
+The SQL workflow follows four main stages:
 
-### 1. Exploratory Data Analysis (EDA)
-- Examine dataset structure and summary statistics.
-- Explore membership type, bike type, and day-of-week distributions.
-- Review ride duration statistics and distributions.
-- Identify initial patterns and characteristics of the dataset.
+1. Initial Data Inspection
+2. Data Quality Assessment
+3. Data Cleaning
+4. Post-Cleaning Validation
 
-### 2. In-Depth Analysis
+The final output is a cleaned dataset used as the input for further exploratory data analysis and in-depth analysis in Python.
 
-Investigate seven key dimensions of riding behaviour:
+## Tools & Technologies
 
-1. Ride Frequency
-2. Bike Type Preferences
-3. Ride Duration
-4. Day-of-Week Patterns
-5. Hourly Riding Patterns
-6. Seasonal Trends
-7. Estimated Distance
-
-## Tools & Libraries
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Google Colab
+- SQL
+- Google BigQuery
 
 ## Purpose
 
-The analysis aims to identify differences in riding behaviour between annual members and casual riders and generate insights that support data-driven business recommendations.
+The objective was to improve data quality, ensure consistency, and prepare a reliable dataset for subsequent analysis.

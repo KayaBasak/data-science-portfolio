@@ -90,7 +90,7 @@ The main analysis focused on seven areas of riding behaviour:
 
 ### 5. Data Visualization – Tableau Public
 
-[**Tableau Public:**](https://public.tableau.com/app/profile/basak.kaya/viz/CyclisticRide-ShareAnalysis/CyclisticRide-ShareAnalysis)
+[**Tableau Public**](https://public.tableau.com/app/profile/basak.kaya/viz/CyclisticRide-ShareAnalysis/CyclisticRide-ShareAnalysis)
 
 Tableau Public was used to communicate the analytical findings through interactive dashboards.
 
@@ -123,15 +123,22 @@ These deliverables will summarize the methodology, key findings, business implic
 
 ## Business Recommendations
 
-Based on the observed riding patterns, the following strategies could help Cyclistic attract more annual members:
+Based on the differences identified between annual members and casual riders, three strategies are proposed to help Cyclistic increase annual membership conversions:
 
-1. **Target Frequent Casual Riders:** Focus marketing efforts on identifying and reaching casual riders who use the service repeatedly, as they may have more to gain from an annual membership.
+1. **Highlight Membership Benefits for Longer Rides**
+   - Casual riders have a longer average ride duration (20.13 minutes) than annual members (12.26 minutes).
+   - Communicate the potential financial and practical benefits of annual membership to casual riders whose usage patterns may make membership more cost-effective.
+   - Provide cost comparisons between casual usage and annual membership at different usage frequencies.
 
-2. **Communicate Membership Value:** Highlight the potential financial benefits of annual membership by comparing membership costs with the costs of individual casual rides at different usage frequencies.
+2. **Target Casual Riders During Their Most Active Periods**
+   - Casual riders show stronger weekend activity, particularly on Saturdays, and are more concentrated in the afternoon and evening.
+   - Schedule targeted membership promotions around these periods to reach casual riders when they are most actively using the service.
 
-3. **Launch Seasonal Membership Campaigns:** Increase annual membership marketing before and during the summer months, when casual ridership is highest.
+3. **Introduce Seasonal Membership Campaigns**
+   - Casual riding activity peaks during the warmer months, particularly July and August, with a more pronounced seasonal variation than among annual members.
+   - Strengthen membership promotion efforts during peak riding months and emphasize the potential value of annual membership for customers who intend to ride regularly beyond the summer season.
 
-These recommendations are based on observed trip patterns. Further customer-level analysis and campaign testing would be needed to evaluate their effectiveness.
+*Note: These recommendations are based on observed trip-level usage patterns. Their effectiveness in increasing membership conversions would need to be evaluated through future campaigns and customer-level analysis.*
 
 ## Limitations
 

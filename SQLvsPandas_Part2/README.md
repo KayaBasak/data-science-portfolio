@@ -76,7 +76,7 @@ SQL-vs-Pandas/
 
 ## Related Article
 
-**Medium Blog:** SQL vs. Pandas: Advanced Data Manipulation Techniques (Part 2) 
+[**Medium Blog:** SQL vs. Pandas: Advanced Data Manipulation Techniques (Part 2)](https://medium.com/@bskky001/sql-vs-pandas-advanced-data-manipulation-techniques-part-2-5aee297b66d3?postPublishedType=repub)
 
 [**Part 1:** SQL vs. Pandas: Comparing Data Manipulation Techniques](https://medium.com/@bskky001/sql-vs-pandas-comparing-data-manipulation-techniques-8cce1e405925)
 

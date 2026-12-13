@@ -42,13 +42,13 @@ SQL-vs-Pandas/
 │
 ├── raw_data.csv
 │
-├── DataPreparation_WorldBankData.py
+├── DataPreparation_WorldBankData.ipynb
 │
 ├── world_bank_data.csv
 │
 ├── SQLqueries.sql
 │
-├── PandasCode.py
+├── PandasCode.ipynb
 │
 └── README.md
 ```

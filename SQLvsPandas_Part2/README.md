@@ -61,7 +61,7 @@ SQL-vs-Pandas/
 │   └── SQLqueries.sql
 │
 ├── Python/
-│   └── PandasCode.py
+│   └── PandasCode.ipynb
 │
 └── README.md
 ```

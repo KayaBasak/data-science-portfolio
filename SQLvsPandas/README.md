@@ -40,11 +40,11 @@ The dataset covers five development indicators across countries and regions from
 ```text
 SQL-vs-Pandas/
 │
-├── world_bank_data.csv
+├── raw_data.csv
 │
 ├── DataPreparation_WorldBankData.py
 │
-├── world_bank_prepared.csv
+├── world_bank_data.csv
 │
 ├── SQLqueries.sql
 │
